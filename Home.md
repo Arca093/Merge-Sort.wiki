@@ -7,3 +7,5 @@ Welcome to the Merge-Sort wiki!
 4. aşama: [16], [11,21], [8], [12,22]
 5. aşama: [11,16,21], [8,12,22]
 6. aşama: [8,11,12,16,21,22]
+
+O(nlogn)
